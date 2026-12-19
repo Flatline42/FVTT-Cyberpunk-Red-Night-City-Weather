@@ -1,18 +1,18 @@
 {
   "id": "cpr-night-city-weather-generator",
    "title": "CPR Night City Weather Generator",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "url": "https://github.com/Flatline42/FVTT-Cyberpunk-Red-Night-City-Weather",
-  "manifest": "https://github.com/Flatline42/FVTT-Cyberpunk-Red-Night-City-Weather/releases/download/1.1.2/module.json",
-  "download": "https://github.com/Flatline42/FVTT-Cyberpunk-Red-Night-City-Weather/releases/download/1.1.2/cpr-night-city-weather-generator.zip",
+  "manifest": "https://github.com/Flatline42/FVTT-Cyberpunk-Red-Night-City-Weather/releases/latest/download/module.json",
+  "download": "https://github.com/Flatline42/FVTT-Cyberpunk-Red-Night-City-Weather/releases/download/v1.2.0/cpr-night-city-weather-generator.zip",
   "compatibility": {
-    "minimum": "10",
-    "verified": "11"
+    "minimum": "11",
+    "verified": "13"
   },
   "relationships": {
     "requires": [
       {
-        "id": "foundryvtt-simple-calendar",
+        "id": "foundryvtt-simple-calendar-reborn",
         "type": "module",
         "compatibility": {}
       }

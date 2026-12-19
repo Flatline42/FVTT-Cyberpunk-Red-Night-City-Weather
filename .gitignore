@@ -1,1 +1,4 @@
 cpr-night-city-weather-generator.zip
+packs/**/LOCK
+packs/**/LOG
+packs/**/LOG.old
