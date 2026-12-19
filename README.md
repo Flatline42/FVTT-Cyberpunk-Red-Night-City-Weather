@@ -14,3 +14,6 @@
 <p>&nbsp;</p>
 <p>Additionally used icons from&nbsp;<br>https://game-icons.net<br>License: CC BY 3.0<br>https://creativecommons.org/licenses/by/3.0/</p>
 <p>CPR Night City Weather Generator is unofficial content provided under the Homebrew Content Policy of R. Talsorian Games and is not approved or endorsed by RTG. This content references materials that are the property of R. Talsorian Games and its licensees.</p>
+
+
+AI Usage: This module is 100% hand written. AI was used to set up an automation script to make future releases easier for me to push out to Github. 
